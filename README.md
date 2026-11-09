@@ -47,9 +47,9 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [🦀🐧 Learn RUST for FREE with the LINUX FOUNDATION](https://blog.vvauban.com/blog/learn-rust-for-free-with-the-linux-foundation)
-- [☕⚠️ Your JOB is not enough to keep your Java skills RELEVANT.](https://blog.vvauban.com/blog/your-job-is-not-enough-to-keep-your-java-skills-relevant)
-- [🏃♂️☕ How a CONNECTED HEALTH APP really works: DEVICE → API → BACKEND](https://blog.vvauban.com/blog/how-a-connected-health-app-really-works-device-api-backend)
-- [☕🤖 JAVA does NOT need an AI rewrite](https://blog.vvauban.com/blog/java-does-not-need-an-ai-rewrite)
-- [📨🏅 KAFKA CERTIFICATION now has a NEW IBM CONFLUENT path](https://blog.vvauban.com/blog/kafka-certification-now-has-a-new-ibm-confluent-path)
+- [☕🔐 JAVA SECURITY: 🔟 warnings from Inside Java](https://blog.vvauban.com/blog/java-security-warnings-from-inside-java)
+- [☕🤝 CONVIVIALITY: The TOP DEVELOPER SKILL in the AI ERA?](https://blog.vvauban.com/blog/conviviality-the-top-developer-skill-in-the-ai-era)
+- [☕📚 Loved &quot;97 Things Every Java Programmer Should Know&quot;? Discover What&#39;s NEXT for 2027!](https://blog.vvauban.com/blog/loved-97-things-every-java-programmer-should-know-discover-what-s-next)
+- [🤝🌍 Can you NURTURE a DEVELOPER COMMUNITY entirely REMOTELY?](https://blog.vvauban.com/blog/can-you-nurture-a-developer-community-entirely-remotely)
+- [☕🧵 STRUCTURED CONCURRENCY LOOMS: Java&#39;s next CONCURRENCY REVOLUTION](https://blog.vvauban.com/blog/structured-concurrency-looms-java-s-next-concurrency-revolution)
 <!-- BLOG-POST-LIST:END -->
