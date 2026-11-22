@@ -47,9 +47,9 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [☕🔐 JAVA SECURITY: 🔟 warnings from Inside Java](https://blog.vvauban.com/blog/java-security-warnings-from-inside-java)
-- [☕🤝 CONVIVIALITY: The TOP DEVELOPER SKILL in the AI ERA?](https://blog.vvauban.com/blog/conviviality-the-top-developer-skill-in-the-ai-era)
-- [☕📚 Loved &quot;97 Things Every Java Programmer Should Know&quot;? Discover What&#39;s NEXT for 2027!](https://blog.vvauban.com/blog/loved-97-things-every-java-programmer-should-know-discover-what-s-next)
-- [🤝🌍 Can you NURTURE a DEVELOPER COMMUNITY entirely REMOTELY?](https://blog.vvauban.com/blog/can-you-nurture-a-developer-community-entirely-remotely)
-- [☕🧵 STRUCTURED CONCURRENCY LOOMS: Java&#39;s next CONCURRENCY REVOLUTION](https://blog.vvauban.com/blog/structured-concurrency-looms-java-s-next-concurrency-revolution)
+- [☕🚀 Java 28 JEP 545: FASTER STARTUP and WARMUP with ZGC!](https://blog.vvauban.com/blog/java-28-jep-545-faster-startup-and-warmup-with-zgc)
+- [☕🗄️ jOOQ: 🔟 INSIGHTS on TYPE-SAFE SQL, DATABASES &amp; AI](https://blog.vvauban.com/blog/jooq-insights-on-type-safe-sql-databases-ai)
+- [☕⚠️ If WORK is your only source of Java knowledge, the MARKET will eventually move faster than you.](https://blog.vvauban.com/blog/if-work-is-your-only-source-of-java-knowledge-the-market-will-eventually)
+- [📊⚙️ MICROSOFT EngThrive: How to MEASURE DEVELOPER PRODUCTIVITY](https://blog.vvauban.com/blog/microsoft-engthrive-how-to-measure-developer-productivity)
+- [👨💻⚖️ MEN in TECH: 10 UNCOMFORTABLE TRUTHS About Women in IT](https://blog.vvauban.com/blog/men-in-tech-10-uncomfortable-truths-about-women-in-it)
 <!-- BLOG-POST-LIST:END -->
