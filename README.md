@@ -47,9 +47,9 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [☕🚀 Java 28 JEP 545: FASTER STARTUP and WARMUP with ZGC!](https://blog.vvauban.com/blog/java-28-jep-545-faster-startup-and-warmup-with-zgc)
-- [☕🗄️ jOOQ: 🔟 INSIGHTS on TYPE-SAFE SQL, DATABASES &amp; AI](https://blog.vvauban.com/blog/jooq-insights-on-type-safe-sql-databases-ai)
-- [☕⚠️ If WORK is your only source of Java knowledge, the MARKET will eventually move faster than you.](https://blog.vvauban.com/blog/if-work-is-your-only-source-of-java-knowledge-the-market-will-eventually)
-- [📊⚙️ MICROSOFT EngThrive: How to MEASURE DEVELOPER PRODUCTIVITY](https://blog.vvauban.com/blog/microsoft-engthrive-how-to-measure-developer-productivity)
-- [👨💻⚖️ MEN in TECH: 10 UNCOMFORTABLE TRUTHS About Women in IT](https://blog.vvauban.com/blog/men-in-tech-10-uncomfortable-truths-about-women-in-it)
+- [🏆 I’m happy to share that I won the XtremeJ 2026 Java Challenge! ☕🚀](https://blog.vvauban.com/blog/i-m-happy-to-share-that-i-won-the-xtremej-2026-java-challenge)
+- [☕🤖 1️⃣2️⃣ AGENT TOPOLOGIES with LANGCHAIN4J-CDI at XtremeJ 2026](https://blog.vvauban.com/blog/1-2-agent-topologies-with-langchain4j-cdi-at-xtremej-2026)
+- [☕🤖 3️⃣ reShapr USE CASES every JAVA developer should know](https://blog.vvauban.com/blog/3-reshapr-use-cases-every-java-developer-should-know)
+- [🎰☕ From MERMAID SPECS to a SPRING BOOT APP with JetBrains Air: SDD in ACTION!](https://blog.vvauban.com/blog/from-mermaid-specs-to-a-spring-boot-app-with-jetbrains-air-sdd-in-action)
+- [☕📰 JAVAPRO NOVEMBER: My TOP 3️⃣ ARTICLES on AI, TESTING &amp; FEATURE FLAGS](https://blog.vvauban.com/blog/javapro-november-my-top-3-articles-on-ai-testing-feature-flags)
 <!-- BLOG-POST-LIST:END -->
