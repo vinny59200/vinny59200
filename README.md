@@ -47,9 +47,9 @@
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [🏆 I’m happy to share that I won the XtremeJ 2026 Java Challenge! ☕🚀](https://blog.vvauban.com/blog/i-m-happy-to-share-that-i-won-the-xtremej-2026-java-challenge)
-- [☕🤖 1️⃣2️⃣ AGENT TOPOLOGIES with LANGCHAIN4J-CDI at XtremeJ 2026](https://blog.vvauban.com/blog/1-2-agent-topologies-with-langchain4j-cdi-at-xtremej-2026)
-- [☕🤖 3️⃣ reShapr USE CASES every JAVA developer should know](https://blog.vvauban.com/blog/3-reshapr-use-cases-every-java-developer-should-know)
-- [🎰☕ From MERMAID SPECS to a SPRING BOOT APP with JetBrains Air: SDD in ACTION!](https://blog.vvauban.com/blog/from-mermaid-specs-to-a-spring-boot-app-with-jetbrains-air-sdd-in-action)
-- [☕📰 JAVAPRO NOVEMBER: My TOP 3️⃣ ARTICLES on AI, TESTING &amp; FEATURE FLAGS](https://blog.vvauban.com/blog/javapro-november-my-top-3-articles-on-ai-testing-feature-flags)
+- [☕🍃 Learn JAVA &amp; SPRING BOOT with JETBRAINS ACADEMY 🚀](https://blog.vvauban.com/blog/learn-java-spring-boot-with-jetbrains-academy)
+- [☕🔗 DISTRIBUTED TRANSACTIONS: 🔟 Lessons from Guy Pardon &amp; Josh Long](https://blog.vvauban.com/blog/distributed-transactions-lessons-from-guy-pardon-josh-long)
+- [☕🔍 MAVEN DEPENDENCY ANALYSIS: When UNUSED Doesn&#39;t Mean UNNECESSARY!](https://blog.vvauban.com/blog/maven-dependency-analysis-when-unused-doesn-t-mean-unnecessary)
+- [🏭⏳ JUST-IN-TIME PROGRAMMING: Stop Coding &quot;JUST IN CASE&quot;!](https://blog.vvauban.com/blog/just-in-time-programming-stop-coding-just-in-case)
+- [🇪🇺💶 TOP 🔟 EUROPEAN Countries for SOFTWARE ENGINEER PAY!](https://blog.vvauban.com/blog/top-european-countries-for-software-engineer-pay)
 <!-- BLOG-POST-LIST:END -->
